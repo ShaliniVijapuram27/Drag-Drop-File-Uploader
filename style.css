@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+
+    /* Gradient background */
+    background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
+    background-size: 300% 300%;
+    animation: gradientShift 12s ease infinite;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+}
+
+/* Animated gradient */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.upload-box {
+    width: 360px;
+    height: 190px;
+    border: 2px dashed #444;
+    border-radius: 15px;
+
+    /* Light gradient box */
+    background: linear-gradient(145deg, #ffffff, #f0f4ff);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.upload-box:hover {
+    transform: translateY(-4px);
+}
+
+.upload-box.active {
+    border-color: #5a67ff;
+    background: linear-gradient(145deg, #eaf0ff, #dce5ff);
+}
+
+/* Button styling */
+button {
+    padding: 10px 18px;
+    background: linear-gradient(45deg, #5a67ff, #7f9cff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(45deg, #4c57e0, #6f8cff);
+}
+
+/* File list */
+#fileList {
+    margin-top: 25px;
+    width: 360px;
+    list-style: none;
+    padding: 0;
+}
+
+#fileList li {
+    background: linear-gradient(120deg, #ffffff, #eef2ff);
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+#fileList li:hover {
+    transform: scale(1.02);
+}
